@@ -1,0 +1,12 @@
+[
+    {
+        "from": "2026-12-02T21:09:08.818Z",
+        "to": "2026-12-02T21:14:46.184Z",
+        "reason": "building the usage tracking itself"
+    },
+    {
+        "from": "2026-12-02T21:19:41.272Z",
+        "to": "2026-12-02T21:19:41.272Z",
+        "reason": "adding AGENTS.md"
+    }
+]

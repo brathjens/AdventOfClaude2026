@@ -6,9 +6,10 @@
   },
   "scripts": {
     "build": "rimraf dist && tsc",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc -p scripts",
     "start": "node dist/index.js",
-    "dev": "tsx src/index.ts"
+    "dev": "tsx src/index.ts",
+    "usage": "tsx scripts/usage.ts"
   },
   "bin": "./dist/index.js",
   "devDependencies": {

@@ -57,3 +57,13 @@ Each task folder contains:
 4. Check it with `-d`, then run it for real.
 
 For part 2, create `<day>.2` the same way. If you leave its `sample` or `source` empty, it falls back to part 1's file, so you don't need to copy the input.
+
+## Claude Code usage
+
+[`USAGE.md`](USAGE.md) lists the estimated cost of the Claude Code sessions per day, at API prices. `yarn usage` rebuilds it from the local session transcripts in `~/.claude/projects/`, so it only works on the machine the sessions ran on.
+
+A pre-commit hook refreshes it automatically whenever a commit touches `src/tasks/`. Enable the hook once after cloning:
+
+```sh
+git config core.hooksPath .githooks
+```

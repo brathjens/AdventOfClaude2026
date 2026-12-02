@@ -1,0 +1,5 @@
+#!/bin/sh
+# When a commit touches a puzzle (src/tasks/), refresh USAGE.md and include it.
+git diff --cached --name-only | grep -q '^src/tasks/' || exit 0
+yarn usage >/dev/null || exit 0 # never block a commit over the usage report
+git add USAGE.md

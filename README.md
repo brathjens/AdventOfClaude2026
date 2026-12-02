@@ -2,6 +2,8 @@
 
 My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written in TypeScript.
 
+> **Note:** This is a play project for seeing what [Claude Code](https://claude.com/claude-code) can do: the solutions here are written by Claude. My own, human-written solutions are in [brathjens/AoC2026](https://github.com/brathjens/AoC2026).
+
 Each puzzle part lives in its own folder and is run through a small CLI that loads the input, times the solution and prints the answer.
 
 ## Setup
